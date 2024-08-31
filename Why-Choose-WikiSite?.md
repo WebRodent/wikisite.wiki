@@ -1,5 +1,3 @@
-# Why Choose WikiSite?
-
 ## **Unified Documentation**
 Consolidate wikis from various repositories into a single, cohesive documentation hub. No more hunting through different repositories—everything your team needs is in one place.
 
